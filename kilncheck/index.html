@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kilncheck · Contract editor</title>
+<link rel="stylesheet" href="/app.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+   <path fill="#a4f2cb" d="M2 3h7v26H2zm10 12L23 3h8L19 16l12 13h-9L12 18z"/>
+  </svg>
+  <strong>Kilncheck</strong><span class="tag">Contract editor</span>
+  <span class="local">Loopback only</span>
+ </div>
+</header>
+<main class="wrap">
+ <div class="intro">
+  <div><h1>Check a batch</h1>
+  <p>Review the rules, inspect flagged records and rerun after edits.</p></div>
+  <button id="run" class="primary">Run checks <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path fill="currentColor" d="M2 0L12 6 2 12Z"/></svg></button>
+ </div>
+ <div class="workspace">
+ <div class="stack">
+  <section>
+   <div class="bar">
+    <h2><small>01</small> Input</h2>
+    <button id="demo">Reset demo</button>
+    <button id="choose">Import data</button><input hidden type="file" id="file" accept=".csv,.jsonl">
+   </div>
+   <div class="meta">
+    <span id="filename">events.csv</span>
+    <select id="format" aria-label="Format"><option value="csv">CSV</option><option value="jsonl">JSONL</option></select>
+    <select id="delimiter" aria-label="Delimiter"><option value=",">Comma</option><option value=";">Semicolon</option><option value="tab">Tab</option></select>
+   </div>
+   <textarea aria-label="Input records" id="data" spellcheck="false" wrap="off"></textarea>
+   <footer><span>1 MiB per file · UTF-8</span><button id="saveData">Save data</button></footer>
+  </section>
+  <section>
+   <div class="bar">
+    <h2><small>02</small> Contract</h2>
+    <button id="load">Import JSON</button><input hidden type="file" id="rules" accept=".json">
+    <button id="infer">Infer draft</button>
+   </div>
+   <textarea aria-label="Contract JSON" id="contract" spellcheck="false" wrap="off"></textarea>
+   <footer><span>Inference samples up to 1,000 rows.</span><button id="saveRules">Save contract</button></footer>
+   <details><summary>Rule guide</summary>
+   <p>Every listed field must exist. Choose string, number, integer, boolean or timestamp with a time zone. Use nullable for empty values, min and max for inclusive numeric bounds (quote fractions), or enum for allowed strings.</p>
+   <p>Use unique for one composite key. Use order.field for a nondecreasing timestamp and order.by for grouping columns. Remove optional rules you do not need. Verify drafts before running.</p></details>
+  </section>
+ </div>
+ <section class="review">
+  <div class="bar"><h2><small>03</small> Review</h2><button id="save" disabled>Save report</button></div>
+  <div id="status" role="status"></div>
+  <div id="results" hidden>
+   <div id="metrics"></div>
+   <div id="track" aria-hidden="true"></div>
+   <div class="filters"><strong>Findings</strong><select id="filter" aria-label="Filter findings"></select></div>
+   <div id="list"></div>
+   <p id="note"></p>
+  </div>
+ </section>
+ </div>
+</main>
+</body>
+</html>

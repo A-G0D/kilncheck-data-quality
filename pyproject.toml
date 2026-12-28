@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kilncheck"
+version = "1.0.0"
+requires-python = ">=3.11"
+description = "Streaming quality checks for tabular ML inputs"
+license = {file = "LICENSE"}
+
+[project.scripts]
+kilncheck = "kilncheck.__main__:main"
+
+[tool.setuptools]
+packages = ["kilncheck"]
+
+[tool.setuptools.package-data]
+kilncheck = ["*.html", "*.css", "*.js"]

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "fields": {
+    "id": {"type": "integer", "min": 1},
+    "site": {"type": "string", "enum": ["north", "south"]},
+    "score": {"type": "number", "min": 0, "max": 1},
+    "at": {"type": "timestamp"}
+  },
+  "unique": ["id"],
+  "order": {"field": "at", "by": ["site"]}
+}

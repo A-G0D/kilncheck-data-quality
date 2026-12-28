@@ -1,0 +1,1290 @@
+{
+  "machine": "x86_64",
+  "platform": "linux",
+  "python": "3.12.14",
+  "runs": [
+    {
+      "batch": {
+        "peak_rss_KiB": 16512,
+        "seconds": 0.020737
+      },
+      "bytes": 84199,
+      "dataset": "winequality-red.csv",
+      "exact_ordered_match": true,
+      "findings_sha256": "29fdf3f04924994cc65bcb9209894c788a1fd0355646582b759f5ec21d3f57e0",
+      "repeated_report_match": true,
+      "report": {
+        "contract_sha256": "48e35e753671e2422873ad4d3f81d5d2e1fab38b67f1dffaa525920a618ecb95",
+        "counts": {
+          "duplicate": 240
+        },
+        "delimiter": ";",
+        "engine": "1.0.0",
+        "examples": [
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"7.4\",\"0.7\",\"0\",\"1.9\",\"0.076\",\"11\",\"34\",\"0.9978\",\"3.51\",\"0.56\",\"9.4\",\"5\"]",
+            "prior_row": 1,
+            "review": "Compare with the first key",
+            "row": 5
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"7.5\",\"0.5\",\"0.36\",\"6.1\",\"0.071\",\"17\",\"102\",\"0.9978\",\"3.35\",\"0.8\",\"10.5\",\"5\"]",
+            "prior_row": 10,
+            "review": "Compare with the first key",
+            "row": 12
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"7.9\",\"0.43\",\"0.21\",\"1.6\",\"0.106\",\"10\",\"37\",\"0.9966\",\"3.17\",\"0.91\",\"9.5\",\"5\"]",
+            "prior_row": 23,
+            "review": "Compare with the first key",
+            "row": 28
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"7.3\",\"0.45\",\"0.36\",\"5.9\",\"0.074\",\"12\",\"87\",\"0.9978\",\"3.33\",\"0.83\",\"10.5\",\"5\"]",
+            "prior_row": 40,
+            "review": "Compare with the first key",
+            "row": 41
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"7.2\",\"0.725\",\"0.05\",\"4.65\",\"0.086\",\"4\",\"11\",\"0.9962\",\"3.41\",\"0.39\",\"10.9\",\"5\"]",
+            "prior_row": 65,
+            "review": "Compare with the first key",
+            "row": 66
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"8.8\",\"0.41\",\"0.64\",\"2.2\",\"0.093\",\"9\",\"42\",\"0.9986\",\"3.54\",\"0.66\",\"10.5\",\"5\"]",
+            "prior_row": 76,
+            "review": "Compare with the first key",
+            "row": 77
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"8.6\",\"0.49\",\"0.28\",\"1.9\",\"0.11\",\"20\",\"136\",\"0.9972\",\"2.93\",\"1.95\",\"9.9\",\"6\"]",
+            "prior_row": 87,
+            "review": "Compare with the first key",
+            "row": 92
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"7.7\",\"0.49\",\"0.26\",\"1.9\",\"0.062\",\"9\",\"31\",\"0.9966\",\"3.39\",\"0.64\",\"9.6\",\"5\"]",
+            "prior_row": 88,
+            "review": "Compare with the first key",
+            "row": 94
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"8.1\",\"0.545\",\"0.18\",\"1.9\",\"0.08\",\"13\",\"35\",\"0.9972\",\"3.3\",\"0.59\",\"9\",\"6\"]",
+            "prior_row": 100,
+            "review": "Compare with the first key",
+            "row": 103
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"8.1\",\"0.575\",\"0.22\",\"2.1\",\"0.077\",\"12\",\"65\",\"0.9967\",\"3.29\",\"0.51\",\"9.2\",\"5\"]",
+            "prior_row": 104,
+            "review": "Compare with the first key",
+            "row": 106
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"7.8\",\"0.56\",\"0.19\",\"1.8\",\"0.104\",\"12\",\"47\",\"0.9964\",\"3.19\",\"0.93\",\"9.5\",\"5\"]",
+            "prior_row": 111,
+            "review": "Compare with the first key",
+            "row": 115
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"8.8\",\"0.55\",\"0.04\",\"2.2\",\"0.119\",\"14\",\"56\",\"0.9962\",\"3.21\",\"0.6\",\"10.9\",\"6\"]",
+            "prior_row": 119,
+            "review": "Compare with the first key",
+            "row": 122
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"5.6\",\"0.5\",\"0.09\",\"2.3\",\"0.049\",\"17\",\"99\",\"0.9937\",\"3.63\",\"0.63\",\"13\",\"5\"]",
+            "prior_row": 132,
+            "review": "Compare with the first key",
+            "row": 133
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"8.4\",\"0.745\",\"0.11\",\"1.9\",\"0.09\",\"16\",\"63\",\"0.9965\",\"3.19\",\"0.82\",\"9.6\",\"5\"]",
+            "prior_row": 136,
+            "review": "Compare with the first key",
+            "row": 141
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"8.3\",\"0.715\",\"0.15\",\"1.8\",\"0.089\",\"10\",\"52\",\"0.9968\",\"3.23\",\"0.77\",\"9.5\",\"5\"]",
+            "prior_row": 137,
+            "review": "Compare with the first key",
+            "row": 142
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"5.2\",\"0.34\",\"0\",\"1.8\",\"0.05\",\"27\",\"63\",\"0.9916\",\"3.68\",\"0.79\",\"14\",\"6\"]",
+            "prior_row": 143,
+            "review": "Compare with the first key",
+            "row": 145
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"7.5\",\"0.6\",\"0.03\",\"1.8\",\"0.095\",\"25\",\"99\",\"0.995\",\"3.35\",\"0.54\",\"10.1\",\"5\"]",
+            "prior_row": 153,
+            "review": "Compare with the first key",
+            "row": 154
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"7.1\",\"0.43\",\"0.42\",\"5.5\",\"0.07\",\"29\",\"129\",\"0.9973\",\"3.42\",\"0.72\",\"10.5\",\"5\"]",
+            "prior_row": 155,
+            "review": "Compare with the first key",
+            "row": 157
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"7.1\",\"0.43\",\"0.42\",\"5.5\",\"0.071\",\"28\",\"128\",\"0.9973\",\"3.42\",\"0.71\",\"10.5\",\"5\"]",
+            "prior_row": 156,
+            "review": "Compare with the first key",
+            "row": 158
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"8\",\"0.42\",\"0.17\",\"2\",\"0.073\",\"6\",\"18\",\"0.9972\",\"3.29\",\"0.61\",\"9.2\",\"6\"]",
+            "prior_row": 172,
+            "review": "Compare with the first key",
+            "row": 173
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"7.3\",\"0.38\",\"0.21\",\"2\",\"0.08\",\"7\",\"35\",\"0.9961\",\"3.33\",\"0.47\",\"9.5\",\"5\"]",
+            "prior_row": 175,
+            "review": "Compare with the first key",
+            "row": 177
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"8.8\",\"0.61\",\"0.14\",\"2.4\",\"0.067\",\"10\",\"42\",\"0.9969\",\"3.19\",\"0.59\",\"9.5\",\"5\"]",
+            "prior_row": 180,
+            "review": "Compare with the first key",
+            "row": 181
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"7.6\",\"0.55\",\"0.21\",\"2.2\",\"0.071\",\"7\",\"28\",\"0.9964\",\"3.28\",\"0.55\",\"9.7\",\"5\"]",
+            "prior_row": 194,
+            "review": "Compare with the first key",
+            "row": 195
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"12.8\",\"0.3\",\"0.74\",\"2.6\",\"0.095\",\"9\",\"28\",\"0.9994\",\"3.2\",\"0.77\",\"10.8\",\"7\"]",
+            "prior_row": 206,
+            "review": "Compare with the first key",
+            "row": 207
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "fixed acidity",
+              "volatile acidity",
+              "citric acid",
+              "residual sugar",
+              "chlorides",
+              "free sulfur dioxide",
+              "total sulfur dioxide",
+              "density",
+              "pH",
+              "sulphates",
+              "alcohol",
+              "quality"
+            ],
+            "observed": "[\"7.7\",\"0.43\",\"0.25\",\"2.6\",\"0.073\",\"29\",\"63\",\"0.99615\",\"3.37\",\"0.58\",\"10.5\",\"6\"]",
+            "prior_row": 226,
+            "review": "Compare with the first key",
+            "row": 229
+          }
+        ],
+        "format": "csv",
+        "input_sha256": "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+        "omitted": 215,
+        "rejected": 240,
+        "rows": 1599,
+        "status": "fail",
+        "violations": 240
+      },
+      "seed": null,
+      "stream": [
+        {
+          "peak_rss_KiB": 14080,
+          "seconds": 0.049021
+        },
+        {
+          "peak_rss_KiB": 14080,
+          "seconds": 0.060119
+        }
+      ]
+    },
+    {
+      "batch": {
+        "peak_rss_KiB": 18548,
+        "seconds": 0.089245
+      },
+      "bytes": 377557,
+      "dataset": "development.csv",
+      "exact_ordered_match": true,
+      "findings_sha256": "cc95ef474fa2b30b502fa942a6269194775d97cee8c296248057a6a425541ebe",
+      "repeated_report_match": true,
+      "report": {
+        "contract_sha256": "45bb1f84deeb95b3aa643975f4091fba3b24ab88c7c2610a628cd01ca0c7c6be",
+        "counts": {
+          "duplicate": 197,
+          "enum": 119,
+          "max": 65,
+          "min": 111,
+          "null": 73,
+          "order": 71,
+          "type": 121
+        },
+        "delimiter": ",",
+        "engine": "1.0.0",
+        "examples": [
+          {
+            "code": "type",
+            "field": "score",
+            "observed": "invalid",
+            "review": "Supply a valid number",
+            "row": 8
+          },
+          {
+            "code": "type",
+            "field": "score",
+            "observed": "invalid",
+            "review": "Supply a valid number",
+            "row": 29
+          },
+          {
+            "code": "type",
+            "field": "at",
+            "observed": "2025-02-30T00:00:00Z",
+            "review": "Supply a valid timestamp",
+            "row": 73
+          },
+          {
+            "code": "enum",
+            "field": "site",
+            "observed": "outpost",
+            "review": "Check spelling against the contract enum",
+            "row": 83
+          },
+          {
+            "code": "null",
+            "field": "score",
+            "observed": "",
+            "review": "Recover a value from the source",
+            "row": 88
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "id"
+            ],
+            "observed": "[\"94\"]",
+            "prior_row": 94,
+            "review": "Compare with the first key",
+            "row": 105
+          },
+          {
+            "code": "min",
+            "field": "score",
+            "observed": "-0.01",
+            "review": "Verify units and minimum 0",
+            "row": 118
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "id"
+            ],
+            "observed": "[\"9\"]",
+            "prior_row": 9,
+            "review": "Compare with the first key",
+            "row": 126
+          },
+          {
+            "code": "enum",
+            "field": "site",
+            "observed": "outpost",
+            "review": "Check spelling against the contract enum",
+            "row": 170
+          },
+          {
+            "code": "type",
+            "field": "at",
+            "observed": "2025-02-30T00:00:00Z",
+            "review": "Supply a valid timestamp",
+            "row": 175
+          },
+          {
+            "code": "type",
+            "field": "score",
+            "observed": "invalid",
+            "review": "Supply a valid number",
+            "row": 198
+          },
+          {
+            "code": "enum",
+            "field": "site",
+            "observed": "outpost",
+            "review": "Check spelling against the contract enum",
+            "row": 250
+          },
+          {
+            "code": "max",
+            "field": "score",
+            "observed": "1.5",
+            "review": "Verify units and maximum 1",
+            "row": 254
+          },
+          {
+            "code": "type",
+            "field": "at",
+            "observed": "2025-02-30T00:00:00Z",
+            "review": "Supply a valid timestamp",
+            "row": 258
+          },
+          {
+            "code": "max",
+            "field": "score",
+            "observed": "1.5",
+            "review": "Verify units and maximum 1",
+            "row": 266
+          },
+          {
+            "code": "max",
+            "field": "score",
+            "observed": "1.5",
+            "review": "Verify units and maximum 1",
+            "row": 277
+          },
+          {
+            "code": "type",
+            "field": "at",
+            "observed": "2025-02-30T00:00:00Z",
+            "review": "Supply a valid timestamp",
+            "row": 284
+          },
+          {
+            "code": "max",
+            "field": "score",
+            "observed": "1.5",
+            "review": "Verify units and maximum 1",
+            "row": 303
+          },
+          {
+            "code": "enum",
+            "field": "site",
+            "observed": "outpost",
+            "review": "Check spelling against the contract enum",
+            "row": 311
+          },
+          {
+            "code": "type",
+            "field": "at",
+            "observed": "2025-02-30T00:00:00Z",
+            "review": "Supply a valid timestamp",
+            "row": 337
+          },
+          {
+            "code": "min",
+            "field": "id",
+            "observed": "0",
+            "review": "Verify units and minimum 1",
+            "row": 337
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "id"
+            ],
+            "observed": "[\"180\"]",
+            "prior_row": 180,
+            "review": "Compare with the first key",
+            "row": 365
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "id"
+            ],
+            "observed": "[\"246\"]",
+            "prior_row": 246,
+            "review": "Compare with the first key",
+            "row": 369
+          },
+          {
+            "code": "type",
+            "field": "score",
+            "observed": "invalid",
+            "review": "Supply a valid number",
+            "row": 387
+          },
+          {
+            "code": "enum",
+            "field": "site",
+            "observed": "outpost",
+            "review": "Check spelling against the contract enum",
+            "row": 395
+          }
+        ],
+        "format": "csv",
+        "input_sha256": "ced76a7681db9cf018c05c3f943b8eeb41c3a5a034b6cc7b417d0922fe98ee33",
+        "omitted": 732,
+        "rejected": 742,
+        "rows": 10000,
+        "status": "fail",
+        "violations": 757
+      },
+      "seed": 17,
+      "stream": [
+        {
+          "peak_rss_KiB": 14208,
+          "seconds": 0.217803
+        },
+        {
+          "peak_rss_KiB": 14208,
+          "seconds": 0.198131
+        }
+      ]
+    },
+    {
+      "batch": {
+        "peak_rss_KiB": 518876,
+        "seconds": 7.380957
+      },
+      "bytes": 39744005,
+      "dataset": "scale.csv",
+      "exact_ordered_match": true,
+      "findings_sha256": "1b2223c364c86505521e81f5337823382e3201113b1f3d838fb6de09a6b7ba31",
+      "repeated_report_match": true,
+      "report": {
+        "contract_sha256": "45bb1f84deeb95b3aa643975f4091fba3b24ab88c7c2610a628cd01ca0c7c6be",
+        "counts": {
+          "duplicate": 18303,
+          "enum": 12677,
+          "max": 6726,
+          "min": 11260,
+          "null": 6783,
+          "order": 6958,
+          "type": 13896
+        },
+        "delimiter": ",",
+        "engine": "1.0.0",
+        "examples": [
+          {
+            "code": "max",
+            "field": "score",
+            "observed": "1.5",
+            "review": "Verify units and maximum 1",
+            "row": 24
+          },
+          {
+            "code": "min",
+            "field": "id",
+            "observed": "0",
+            "review": "Verify units and minimum 1",
+            "row": 58
+          },
+          {
+            "code": "order",
+            "field": "at",
+            "group": "[\"north\"]",
+            "observed": "2024-01-01T00:00:00Z",
+            "prior_row": 92,
+            "prior_utc": "2025-01-01T00:01:32+00:00",
+            "review": "Check UTC time or reorder input",
+            "row": 94
+          },
+          {
+            "code": "null",
+            "field": "score",
+            "observed": "",
+            "review": "Recover a value from the source",
+            "row": 106
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "id"
+            ],
+            "observed": "[\"47\"]",
+            "prior_row": 47,
+            "review": "Compare with the first key",
+            "row": 108
+          },
+          {
+            "code": "enum",
+            "field": "site",
+            "observed": "outpost",
+            "review": "Check spelling against the contract enum",
+            "row": 115
+          },
+          {
+            "code": "max",
+            "field": "score",
+            "observed": "1.5",
+            "review": "Verify units and maximum 1",
+            "row": 120
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "id"
+            ],
+            "observed": "[\"89\"]",
+            "prior_row": 89,
+            "review": "Compare with the first key",
+            "row": 124
+          },
+          {
+            "code": "enum",
+            "field": "site",
+            "observed": "outpost",
+            "review": "Check spelling against the contract enum",
+            "row": 129
+          },
+          {
+            "code": "type",
+            "field": "score",
+            "observed": "invalid",
+            "review": "Supply a valid number",
+            "row": 141
+          },
+          {
+            "code": "type",
+            "field": "at",
+            "observed": "2025-02-30T00:00:00Z",
+            "review": "Supply a valid timestamp",
+            "row": 148
+          },
+          {
+            "code": "enum",
+            "field": "site",
+            "observed": "outpost",
+            "review": "Check spelling against the contract enum",
+            "row": 168
+          },
+          {
+            "code": "enum",
+            "field": "site",
+            "observed": "outpost",
+            "review": "Check spelling against the contract enum",
+            "row": 177
+          },
+          {
+            "code": "order",
+            "field": "at",
+            "group": "[\"south\"]",
+            "observed": "2024-01-01T00:00:00Z",
+            "prior_row": 176,
+            "prior_utc": "2025-01-01T00:02:56+00:00",
+            "review": "Check UTC time or reorder input",
+            "row": 178
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "id"
+            ],
+            "observed": "[\"75\"]",
+            "prior_row": 75,
+            "review": "Compare with the first key",
+            "row": 186
+          },
+          {
+            "code": "enum",
+            "field": "site",
+            "observed": "outpost",
+            "review": "Check spelling against the contract enum",
+            "row": 191
+          },
+          {
+            "code": "type",
+            "field": "score",
+            "observed": "invalid",
+            "review": "Supply a valid number",
+            "row": 205
+          },
+          {
+            "code": "order",
+            "field": "at",
+            "group": "[\"north\"]",
+            "observed": "2024-01-01T00:00:00Z",
+            "prior_row": 231,
+            "prior_utc": "2025-01-01T00:03:51+00:00",
+            "review": "Check UTC time or reorder input",
+            "row": 234
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "id"
+            ],
+            "observed": "[\"10\"]",
+            "prior_row": 10,
+            "review": "Compare with the first key",
+            "row": 243
+          },
+          {
+            "code": "type",
+            "field": "score",
+            "observed": "invalid",
+            "review": "Supply a valid number",
+            "row": 248
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "id"
+            ],
+            "observed": "[\"72\"]",
+            "prior_row": 72,
+            "review": "Compare with the first key",
+            "row": 248
+          },
+          {
+            "code": "enum",
+            "field": "site",
+            "observed": "outpost",
+            "review": "Check spelling against the contract enum",
+            "row": 270
+          },
+          {
+            "code": "min",
+            "field": "score",
+            "observed": "-0.01",
+            "review": "Verify units and minimum 0",
+            "row": 272
+          },
+          {
+            "code": "min",
+            "field": "score",
+            "observed": "-0.01",
+            "review": "Verify units and minimum 0",
+            "row": 284
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "id"
+            ],
+            "observed": "[\"289\"]",
+            "prior_row": 289,
+            "review": "Compare with the first key",
+            "row": 299
+          }
+        ],
+        "format": "csv",
+        "input_sha256": "975dfd2dc7795fdf505576f7281e880533f22aebc81c9f72c704728b9a62e27d",
+        "omitted": 76578,
+        "rejected": 74517,
+        "rows": 1000000,
+        "status": "fail",
+        "violations": 76603
+      },
+      "seed": 91,
+      "stream": [
+        {
+          "peak_rss_KiB": 18688,
+          "seconds": 18.515224
+        },
+        {
+          "peak_rss_KiB": 18688,
+          "seconds": 21.319868
+        }
+      ]
+    },
+    {
+      "batch": {
+        "peak_rss_KiB": 50520,
+        "seconds": 0.63209
+      },
+      "bytes": 3480894,
+      "dataset": "held-out.jsonl",
+      "exact_ordered_match": true,
+      "findings_sha256": "20b560856e9bd04887353ed065c892614c54449c1f7885c11d35c07b64c976e3",
+      "repeated_report_match": true,
+      "report": {
+        "contract_sha256": "45bb1f84deeb95b3aa643975f4091fba3b24ab88c7c2610a628cd01ca0c7c6be",
+        "counts": {
+          "duplicate": 877,
+          "enum": 636,
+          "extra": 695,
+          "max": 343,
+          "min": 586,
+          "missing": 847,
+          "null": 351,
+          "order": 346,
+          "type": 612
+        },
+        "delimiter": null,
+        "engine": "1.0.0",
+        "examples": [
+          {
+            "code": "duplicate",
+            "field": [
+              "id"
+            ],
+            "observed": "[\"1\"]",
+            "prior_row": 1,
+            "review": "Compare with the first key",
+            "row": 2
+          },
+          {
+            "code": "duplicate",
+            "field": [
+              "id"
+            ],
+            "observed": "[\"9\"]",
+            "prior_row": 9,
+            "review": "Compare with the first key",
+            "row": 15
+          },
+          {
+            "code": "enum",
+            "field": "site",
+            "observed": "outpost",
+            "review": "Check spelling against the contract enum",
+            "row": 33
+          },
+          {
+            "code": "missing",
+            "field": "score",
+            "observed": null,
+            "review": "Restore the required column",
+            "row": 55
+          },
+          {
+            "code": "null",
+            "field": "score",
+            "observed": null,
+            "review": "Recover a value from the source",
+            "row": 57
+          },
+          {
+            "code": "type",
+            "field": "score",
+            "observed": "invalid",
+            "review": "Supply a valid number",
+            "row": 65
+          },
+          {
+            "code": "missing",
+            "field": "score",
+            "observed": null,
+            "review": "Restore the required column",
+            "row": 82
+          },
+          {
+            "code": "extra",
+            "field": "debug",
+            "observed": true,
+            "review": "Remove or declare this column",
+            "row": 91
+          },
+          {
+            "code": "order",
+            "field": "at",
+            "group": "[\"south\"]",
+            "observed": "2024-01-01T00:00:00Z",
+            "prior_row": 92,
+            "prior_utc": "2025-01-01T00:01:32+00:00",
+            "review": "Check UTC time or reorder input",
+            "row": 93
+          },
+          {
+            "code": "type",
+            "field": "at",
+            "observed": "2025-02-30T00:00:00Z",
+            "review": "Supply a valid timestamp",
+            "row": 97
+          },
+          {
+            "code": "type",
+            "field": "score",
+            "observed": "invalid",
+            "review": "Supply a valid number",
+            "row": 106
+          },
+          {
+            "code": "enum",
+            "field": "site",
+            "observed": "outpost",
+            "review": "Check spelling against the contract enum",
+            "row": 114
+          },
+          {
+            "code": "order",
+            "field": "at",
+            "group": "[\"north\"]",
+            "observed": "2024-01-01T00:00:00Z",
+            "prior_row": 126,
+            "prior_utc": "2025-01-01T00:02:06+00:00",
+            "review": "Check UTC time or reorder input",
+            "row": 127
+          },
+          {
+            "code": "enum",
+            "field": "site",
+            "observed": "outpost",
+            "review": "Check spelling against the contract enum",
+            "row": 149
+          },
+          {
+            "code": "missing",
+            "field": "score",
+            "observed": null,
+            "review": "Restore the required column",
+            "row": 155
+          },
+          {
+            "code": "missing",
+            "field": "score",
+            "observed": null,
+            "review": "Restore the required column",
+            "row": 171
+          },
+          {
+            "code": "max",
+            "field": "score",
+            "json_number": true,
+            "observed": "1.5",
+            "review": "Verify units and maximum 1",
+            "row": 175
+          },
+          {
+            "code": "min",
+            "field": "id",
+            "json_number": true,
+            "observed": "0",
+            "review": "Verify units and minimum 1",
+            "row": 194
+          },
+          {
+            "code": "type",
+            "field": "at",
+            "observed": "2025-02-30T00:00:00Z",
+            "review": "Supply a valid timestamp",
+            "row": 196
+          },
+          {
+            "code": "min",
+            "field": "score",
+            "json_number": true,
+            "observed": "-0.01",
+            "review": "Verify units and minimum 0",
+            "row": 210
+          },
+          {
+            "code": "missing",
+            "field": "score",
+            "observed": null,
+            "review": "Restore the required column",
+            "row": 239
+          },
+          {
+            "code": "min",
+            "field": "score",
+            "json_number": true,
+            "observed": "-0.01",
+            "review": "Verify units and minimum 0",
+            "row": 240
+          },
+          {
+            "code": "min",
+            "field": "score",
+            "json_number": true,
+            "observed": "-0.01",
+            "review": "Verify units and minimum 0",
+            "row": 243
+          },
+          {
+            "code": "enum",
+            "field": "site",
+            "observed": "outpost",
+            "review": "Check spelling against the contract enum",
+            "row": 249
+          },
+          {
+            "code": "missing",
+            "field": "score",
+            "observed": null,
+            "review": "Restore the required column",
+            "row": 257
+          }
+        ],
+        "format": "jsonl",
+        "input_sha256": "02ea7d0b37068ac5487ef63f9df2635ac239380ded8ce3e42ff13b5c8d8c3345",
+        "omitted": 5268,
+        "rejected": 5108,
+        "rows": 50000,
+        "status": "fail",
+        "violations": 5293
+      },
+      "seed": 271828,
+      "stream": [
+        {
+          "peak_rss_KiB": 15104,
+          "seconds": 1.243871
+        },
+        {
+          "peak_rss_KiB": 15104,
+          "seconds": 1.443965
+        }
+      ]
+    }
+  ],
+  "sqlite": "3.53.1"
+}

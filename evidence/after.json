@@ -1,0 +1,14 @@
+{
+  "contract_sha256": "45bb1f84deeb95b3aa643975f4091fba3b24ab88c7c2610a628cd01ca0c7c6be",
+  "counts": {},
+  "delimiter": ",",
+  "engine": "1.0.0",
+  "examples": [],
+  "format": "csv",
+  "input_sha256": "7f2dff5b1f37663093c788e5f54560e481e9d6376ec22bff2509de2b25c45188",
+  "omitted": 0,
+  "rejected": 0,
+  "rows": 5,
+  "status": "pass",
+  "violations": 0
+}

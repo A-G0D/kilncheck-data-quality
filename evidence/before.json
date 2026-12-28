@@ -1,0 +1,70 @@
+{
+  "contract_sha256": "45bb1f84deeb95b3aa643975f4091fba3b24ab88c7c2610a628cd01ca0c7c6be",
+  "counts": {
+    "duplicate": 1,
+    "enum": 1,
+    "max": 1,
+    "null": 1,
+    "order": 1,
+    "type": 1
+  },
+  "delimiter": ",",
+  "engine": "1.0.0",
+  "examples": [
+    {
+      "code": "max",
+      "field": "score",
+      "observed": "1.4",
+      "review": "Verify units and maximum 1",
+      "row": 3
+    },
+    {
+      "code": "duplicate",
+      "field": [
+        "id"
+      ],
+      "observed": "[\"102\"]",
+      "prior_row": 2,
+      "review": "Compare with the first key",
+      "row": 3
+    },
+    {
+      "code": "order",
+      "field": "at",
+      "group": "[\"north\"]",
+      "observed": "2025-01-01T09:59:00Z",
+      "prior_row": 1,
+      "prior_utc": "2025-01-01T10:00:00+00:00",
+      "review": "Check UTC time or reorder input",
+      "row": 3
+    },
+    {
+      "code": "null",
+      "field": "score",
+      "observed": "",
+      "review": "Recover a value from the source",
+      "row": 4
+    },
+    {
+      "code": "enum",
+      "field": "site",
+      "observed": "east",
+      "review": "Check spelling against the contract enum",
+      "row": 4
+    },
+    {
+      "code": "type",
+      "field": "score",
+      "observed": "ok",
+      "review": "Supply a valid number",
+      "row": 5
+    }
+  ],
+  "format": "csv",
+  "input_sha256": "50011c52267ab2a5acd3d82064143c8e985313e0cce840a7cbef2358b9613f00",
+  "omitted": 0,
+  "rejected": 3,
+  "rows": 5,
+  "status": "fail",
+  "violations": 6
+}
